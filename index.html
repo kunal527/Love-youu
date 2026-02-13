@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pratibha Kiss Day Final Boss 💋</title>
+
+<style>
+body{
+margin:0;
+overflow:hidden;
+background:radial-gradient(circle at center,#ff99cc,#ff4da6,#cc0066);
+height:100vh;
+font-family:sans-serif;
+color:white;
+perspective:1200px;
+transition:background 3s;
+}
+
+h1{
+position:absolute;
+top:20px;
+width:100%;
+text-align:center;
+text-shadow:0 0 20px white;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{text-shadow:0 0 10px white;}
+to{text-shadow:0 0 40px pink;}
+}
+
+.photo{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:200px;
+height:200px;
+border-radius:50%;
+border:6px solid white;
+object-fit:cover;
+box-shadow:0 0 40px white;
+z-index:2;
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+0%{transform:translate(-50%,-50%) translateY(0);}
+50%{transform:translate(-50%,-50%) translateY(-15px);}
+100%{transform:translate(-50%,-50%) translateY(0);}
+}
+
+.scene{
+position:absolute;
+width:100%;
+height:100%;
+transform-style:preserve-3d;
+animation:rotate 25s linear infinite;
+}
+
+@keyframes rotate{
+from{transform:rotateY(0deg);}
+to{transform:rotateY(360deg);}
+}
+
+.kiss{
+position:absolute;
+font-size:35px;
+cursor:pointer;
+animation:float3d 8s linear infinite;
+}
+
+@keyframes float3d{
+0%{transform:translateZ(-600px) translateY(100vh);}
+100%{transform:translateZ(600px) translateY(-100vh);}
+}
+
+.meteor{
+position:absolute;
+width:3px;
+height:80px;
+background:white;
+animation:meteor 2s linear infinite;
+}
+
+@keyframes meteor{
+0%{transform:translate(0,0) rotate(45deg);}
+100%{transform:translate(-800px,800px) rotate(45deg);}
+}
+
+.message{
+position:absolute;
+bottom:40px;
+width:100%;
+text-align:center;
+font-size:22px;
+display:none;
+animation:fadeIn 3s forwards;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+button{
+position:absolute;
+bottom:100px;
+left:50%;
+transform:translateX(-50%);
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#cc0066;
+font-size:18px;
+cursor:pointer;
+box-shadow:0 0 20px white;
+}
+
+button:hover{
+transform:translateX(-50%) scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="music.mp3" type="audio/mp3">
+</audio>
+
+<h1>Happy Kiss Day My Chikku 💋</h1>
+
+<img src="pratibha.jpg" class="photo">
+
+<div class="scene" id="scene"></div>
+
+<button onclick="finalBoss()">Unleash My Infinite Love 💖</button>
+
+<div class="message" id="msg">
+Even if miles keep us apart,  
+my kisses will always travel through the stars to you 💫💋  
+Happy Kiss Day Pratibha 😘❤️
+</div>
+
+<script>
+
+let scene=document.getElementById("scene");
+
+for(let i=0;i<50;i++){
+let kiss=document.createElement("div");
+kiss.className="kiss";
+kiss.innerHTML="💋";
+kiss.style.left=Math.random()*100+"vw";
+kiss.style.animationDelay=Math.random()*6+"s";
+
+kiss.onclick=function(){
+kiss.innerHTML="💖";
+kiss.style.fontSize="45px";
+};
+
+scene.appendChild(kiss);
+}
+
+for(let i=0;i<8;i++){
+let meteor=document.createElement("div");
+meteor.className="meteor";
+meteor.style.top=Math.random()*100+"vh";
+meteor.style.left=Math.random()*100+"vw";
+meteor.style.animationDelay=Math.random()*5+"s";
+document.body.appendChild(meteor);
+}
+
+function finalBoss(){
+document.getElementById("msg").style.display="block";
+document.body.style.background="radial-gradient(circle at center,#ff66a3,#ff3385,#99004d)";
+createFireworks();
+}
+
+function createFireworks(){
+for(let i=0;i<20;i++){
+let heart=document.createElement("div");
+heart.innerHTML="💖";
+heart.style.position="absolute";
+heart.style.left="50%";
+heart.style.top="50%";
+heart.style.fontSize="30px";
+heart.style.transform=`translate(-50%,-50%) translate(${Math.random()*600-300}px,${Math.random()*600-300}px)`;
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),2000);
+}
+}
+
+</script>
+
+</body>
+</html>
